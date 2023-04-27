@@ -9,7 +9,9 @@ man redigerer Altinn-apper.
 
 ### Definisjoner
 Hva er en ressurs? Her er mange svar. Det korteste er at det<br>
-er en json + policy.
+er en json + policy. Her er [mer på dummy prosjektets wiki.](https://github.com/Torgeir333/ressursdummy1/wiki)
+
+Her er [mer fra teknisk arkitekt Rune](https://docs.altinn.studio/technology/solutions/altinn-studio/designer/resourcemanagement/).
 
 <hd>
 <br>
