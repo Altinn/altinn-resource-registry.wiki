@@ -1,7 +1,8 @@
 Her er notater på frontend utvikling etc.
 
 Her er en oppdatering på RuneSkisse (2 x 3 ressurs-parametre, screenshot 27. april 2023).<br>
-Alle felter funksjonelle. Knapper er bare til pynt ennå. Interaktiv versjon ligger i ressursdummy1 repo.<br> 
+Alle felter fra @digdir/design-system-react er funksjonelle. <br>
+Knapper er bare til pynt ennå. Interaktiv versjon ligger i ressursdummy1 repo.<br> 
 Neste delmål er å flytte inn som "HalloVerden" app i <br>
 Altinn Studio /frontend/resourceadm/ og kjøre opp i Docker.
 
