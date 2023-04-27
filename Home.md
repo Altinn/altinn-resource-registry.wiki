@@ -23,7 +23,7 @@ Her er [mer fra teknisk arkitekt Rune](https://docs.altinn.studio/technology/sol
 [Arbeid pågår](wiki/Backend) i Altinn Studio controllere.
 
 ### Frontend
-[Arbeid pågår](/wiki/Frontend) med integrasjon inn i Altinn Studio webpack bygging til bundles<br>
+[Arbeid pågår](wiki/Frontend) med integrasjon inn i Altinn Studio webpack bygging til bundles<br>
 og så kjøring i Docker.
 
 ### UX
