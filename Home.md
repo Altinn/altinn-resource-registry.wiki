@@ -14,7 +14,8 @@ er en json + policy.
 <hd>
 <br>
 <br>
-## Notater på progresjon.
+
+## Notater på progresjon
 
 ### Backend
 Arbeid pågår i Altinn Studio controllere.
