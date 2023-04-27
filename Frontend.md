@@ -1,0 +1,1 @@
+Her er notater på frontend utvikling etc.
