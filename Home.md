@@ -29,5 +29,5 @@ og så kjøring i Docker.
 ### UX
 Arbeid har blitt gjort på å kartlegge brukerne av ressurser.
 
-Arbeid pågår med skisser for de meste elementære funksjoner, som å bygge en ny <br>
+[Arbeid pågår](wiki/UX-siden) med skisser for de meste elementære funksjoner, som å bygge en ny <br>
 ressurs, og redigere en ressurs.
