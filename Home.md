@@ -20,7 +20,7 @@ Her er [mer fra teknisk arkitekt Rune](https://docs.altinn.studio/technology/sol
 ## Notater på progresjon
 
 ### Backend
-Arbeid pågår i Altinn Studio controllere.
+[Arbeid pågår](wiki/Backend) i Altinn Studio controllere.
 
 ### Frontend
 Arbeid pågår med integrasjon inn i Altinn Studio webpack bygging til bundles<br>
