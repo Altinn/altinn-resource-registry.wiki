@@ -24,7 +24,7 @@ Her er [mer fra teknisk arkitekt Rune](https://docs.altinn.studio/altinn-studio/
 
 ### Frontend
 [Arbeid pågår](wiki/Frontend) med integrasjon inn i Altinn Studio webpack bygging til bundles<br>
-og så kjøring i Docker.
+og så kjøring i Docker. Vår demo app kjører nå inni Altinn Studio per 31.05.23.
 
 ### UX
 Arbeid har blitt gjort på å kartlegge brukerne av ressurser.
