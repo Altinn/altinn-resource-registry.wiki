@@ -20,7 +20,8 @@ Her er [mer fra teknisk arkitekt Rune](https://docs.altinn.studio/altinn-studio/
 ## Notater på progresjon
 
 ### Backend
-[Arbeid pågår](wiki/Backend) i Altinn Studio controllere.
+[Arbeid pågår](wiki/Backend) i Altinn Studio controllere.<br>
+PR av 16. mai gjorde mulig kall fra Frontend til Backend i Docker. En milepæl.<br>
 
 ### Frontend
 [Arbeid pågår](wiki/Frontend) med integrasjon inn i Altinn Studio webpack bygging til bundles<br>
